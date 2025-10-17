@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.Card{
+  background-color: rgb(185, 37, 62);
+  border-radius: 20px;
+  margin: 20px;
+  padding: 10px;
+}
+.Navbar{
+  background-color: rgb(185, 37, 62);
+  border-radius: 20px;
+  margin: 20px;
+  padding: 10px;
+}
